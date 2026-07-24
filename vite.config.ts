@@ -4,7 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 // Repo name = URL path on GitHub Pages. Override with FORGE_BASE
 // (e.g. FORGE_BASE=/other-repo/ npm run build) if the repo is renamed.
-const base = process.env.FORGE_BASE ?? '/Hypertrophy-App/'
+const base = process.env.FORGE_BASE ?? '/Hypertrophy-App-New/'
 
 export default defineConfig({
   base,
